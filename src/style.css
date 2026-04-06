@@ -1,5 +1,55 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b6623;
+  font-family: Arial, sans-serif;
+}
+
+
+.card {
+  width: 250px;
+  height: 350px;
+  background: white;
+  border-radius: 15px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+.number {
+  font-size: 80px;
+  text-align: center;
+  line-height: 350px;
+}
+
+.top-suit {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 40px;
+}
+
+.bottom-suit {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 40px;
+  transform: rotate(180deg);
+}
+
+
+.spade,
+.club {
+  color: black;
+}
+
+.heart,
+.diamond {
+  color: red;
 }
